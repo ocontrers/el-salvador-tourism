@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>El Salvador — Tierra de Fuego y Mar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ═══════════════ NAVBAR ═══════════════ -->
+  <header class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-icon">🌋</span>
+      <span class="logo-text">ElSalvador</span>
+    </div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#destinos">Destinos</a>
+      <a href="#info">El País</a>
+      <a href="#galeria">Galería</a>
+      <a href="#contacto">Contacto</a>
+      <a href="#" class="nav-cta">Planear Viaje</a>
+    </nav>
+  </header>
+
+  <!-- ═══════════════ HERO ═══════════════ -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg">
+      <div class="hero-gradient"></div>
+      <div class="volcano-silhouette"></div>
+      <div class="wave-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-label">Centroamérica · 21,041 km²</p>
+      <h1 class="hero-title">
+        Tierra de<br />
+        <em>Fuego y Mar</em>
+      </h1>
+      <p class="hero-subtitle">
+        Volcanes imponentes, playas de surf de clase mundial y una cultura viva<br class="desktop-br" />
+        que late desde Suchitoto hasta La Libertad.
+      </p>
+      <div class="hero-actions">
+        <a href="#destinos" class="btn-primary">Explorar Destinos</a>
+        <a href="#info" class="btn-ghost">Conocer Más</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Desliza</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ GALERÍA / DESTINOS ═══════════════ -->
+  <section class="section-destinos" id="destinos">
+    <div class="section-header">
+      <p class="section-label">Destinos</p>
+      <h2 class="section-title">Lugares que Enamoran</h2>
+    </div>
+
+    <!-- Filtros JavaScript -->
+    <div class="filter-bar" id="filterBar">
+      <button class="filter-btn active" data-filter="all">Todos</button>
+      <button class="filter-btn" data-filter="playa">🏄 Playas</button>
+      <button class="filter-btn" data-filter="naturaleza">🌿 Naturaleza</button>
+      <button class="filter-btn" data-filter="cultura">🏛️ Cultura</button>
+      <button class="filter-btn" data-filter="aventura">⛰️ Aventura</button>
+    </div>
+
+    <div class="galeria" id="galeria">
+
+      <article class="card" data-category="playa">
+        <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&q=80')"></div>
+        <div class="card-body">
+          <span class="card-tag">🏄 Playa</span>
+          <h3>El Tunco</h3>
+          <p>El paraíso del surf salvadoreño. Olas perfectas, atardeceres dorados y una escena vibrante a orillas del Pacífico.</p>
+          <a href="#" class="card-link">Descubrir →</a>
+        </div>
+      </article>
+
+      <article class="card" data-category="cultura">
+        <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?w=600&q=80')"></div>
+        <div class="card-body">
+          <span class="card-tag">🏛️ Cultura</span>
+          <h3>Suchitoto</h3>
+          <p>Ciudad colonial de techos de teja y adoquines. Arte, gastronomía y el imponente Lago de Suchitlán en su horizonte.</p>
+          <a href="#" class="card-link">Descubrir →</a>
+        </div>
+      </article>
+
+      <article class="card" data-category="aventura">
+        <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=600&q=80')"></div>
+        <div class="card-body">
+          <span class="card-tag">⛰️ Aventura</span>
+          <h3>Volcán Santa Ana</h3>
+          <p>El volcán más alto del país. Una caminata épica que culmina con vistas al lago cráter de aguas turquesas.</p>
+          <a href="#" class="card-link">Descubrir →</a>
+        </div>
+      </article>
+
+      <article class="card" data-category="naturaleza">
+        <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1448375240586-882707db888b?w=600&q=80')"></div>
+        <div class="card-body">
+          <span class="card-tag">🌿 Naturaleza</span>
+          <h3>Parque Nacional El Imposible</h3>
+          <p>La reserva forestal más grande de El Salvador. Cascadas, fauna endémica y senderos que sorprenden a cada paso.</p>
+          <a href="#" class="card-link">Descubrir →</a>
+        </div>
+      </article>
+
+      <article class="card" data-category="cultura">
+        <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1555993539-1732b0258235?w=600&q=80')"></div>
+        <div class="card-body">
+          <span class="card-tag">🏛️ Cultura</span>
+          <h3>Joya de Cerén</h3>
+          <p>La "Pompeya de América". Sitio arqueológico maya Patrimonio de la Humanidad, conservado bajo ceniza volcánica.</p>
+          <a href="#" class="card-link">Descubrir →</a>
+        </div>
+      </article>
+
+      <article class="card" data-category="playa">
+        <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1505118380757-91f5f5632de0?w=600&q=80')"></div>
+        <div class="card-body">
+          <span class="card-tag">🏄 Playa</span>
+          <h3>Playa El Cuco</h3>
+          <p>Aguas calmadas, arena fina y palmeras que mecen la brisa del Pacífico. La playa preferida de las familias salvadoreñas.</p>
+          <a href="#" class="card-link">Descubrir →</a>
+        </div>
+      </article>
+
+      <article class="card" data-category="naturaleza">
+        <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1501854140801-50d01698950b?w=600&q=80')"></div>
+        <div class="card-body">
+          <span class="card-tag">🌿 Naturaleza</span>
+          <h3>Lago de Coatepeque</h3>
+          <p>Lago volcánico de aguas cristalinas azul-turquesa. Un destino para kayak, natación y descanso en las alturas.</p>
+          <a href="#" class="card-link">Descubrir →</a>
+        </div>
+      </article>
+
+      <article class="card" data-category="aventura">
+        <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1526772662000-3f88f10405ff?w=600&q=80')"></div>
+        <div class="card-body">
+          <span class="card-tag">⛰️ Aventura</span>
+          <h3>Ruta de Las Flores</h3>
+          <p>Cuatro pueblos mágicos entre cafetales y flores de mil colores. La ruta más pintoresca del occidente salvadoreño.</p>
+          <a href="#" class="card-link">Descubrir →</a>
+        </div>
+      </article>
+
+      <article class="card" data-category="cultura">
+        <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=600&q=80')"></div>
+        <div class="card-body">
+          <span class="card-tag">🏛️ Cultura</span>
+          <h3>San Salvador</h3>
+          <p>Capital vibrante con modernos centros culturales, gastronomía de autor y el histórico Barrio Antiguo lleno de murales.</p>
+          <a href="#" class="card-link">Descubrir →</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════ INFO / EL PAÍS ═══════════════ -->
+  <section class="section-info" id="info">
+    <div class="info-title-wrapper">
+      <p class="section-label">El País</p>
+      <h2 class="section-title light">Datos Esenciales</h2>
+    </div>
+    <div class="info-grid">
+      <div class="info-card">
+        <div class="info-icon">🌎</div>
+        <h4>Ubicación</h4>
+        <p>América Central, costa del Océano Pacífico. Limita con Guatemala, Honduras y el Pacífico.</p>
+      </div>
+      <div class="info-card">
+        <div class="info-icon">🗣️</div>
+        <h4>Idioma</h4>
+        <p>Español. Con expresiones únicas como "chilero", "cipote" y el inconfundible "bicho".</p>
+      </div>
+      <div class="info-card">
+        <div class="info-icon">💰</div>
+        <h4>Moneda</h4>
+        <p>Dólar estadounidense (USD) y Bitcoin (BTC) — primer país en adoptar Bitcoin como moneda legal.</p>
+      </div>
+      <div class="info-card">
+        <div class="info-icon">🌡️</div>
+        <h4>Clima</h4>
+        <p>Tropical. Temporada seca (nov–abr) y lluviosa (may–oct). Temperatura media de 23–28°C.</p>
+      </div>
+      <div class="info-card">
+        <div class="info-icon">✈️</div>
+        <h4>Cómo Llegar</h4>
+        <p>Aeropuerto Internacional Monseñor Romero (SAL), a 44 km de la capital, con vuelos internacionales.</p>
+      </div>
+      <div class="info-card">
+        <div class="info-icon">🫔</div>
+        <h4>Gastronomía</h4>
+        <p>Las pupusas son el plato nacional. También yuca frita, sopa de pata, tamales y nuegados.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ CONTADOR / INTERACTIVO JS ═══════════════ -->
+  <section class="section-stats">
+    <div class="stats-wrapper">
+      <div class="stat-item" data-target="6" data-suffix=" millones">
+        <div class="stat-number" id="stat0">0</div>
+        <div class="stat-label">Habitantes</div>
+      </div>
+      <div class="stat-item" data-target="23" data-suffix=" volcanes">
+        <div class="stat-number" id="stat1">0</div>
+        <div class="stat-label">Volcanes</div>
+      </div>
+      <div class="stat-item" data-target="321" data-suffix=" km">
+        <div class="stat-number" id="stat2">0</div>
+        <div class="stat-label">Costa Pacífica</div>
+      </div>
+      <div class="stat-item" data-target="13" data-suffix=" departamentos">
+        <div class="stat-number" id="stat3">0</div>
+        <div class="stat-label">Departamentos</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ CTA BANNER ═══════════════ -->
+  <section class="section-cta" id="contacto">
+    <div class="cta-content">
+      <h2>¿Listo para tu aventura?</h2>
+      <p>El Salvador te espera con volcanes, surf, cultura y la calidez de su gente.</p>
+      <a href="#" class="btn-primary large">Planear mi Viaje</a>
+    </div>
+  </section>
+
+  <!-- ═══════════════ FOOTER ═══════════════ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <span class="logo-icon">🌋</span>
+        <span class="logo-text">ElSalvador</span>
+        <p class="footer-tagline">Tierra de Fuego y Mar</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="#destinos">Destinos</a>
+        <a href="#info">El País</a>
+        <a href="#galeria">Galería</a>
+        <a href="#">Turismo</a>
+      </nav>
+      <div class="footer-social">
+        <a href="#" aria-label="Instagram">📸</a>
+        <a href="#" aria-label="Facebook">👍</a>
+        <a href="#" aria-label="YouTube">▶️</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 El Salvador | Todos los derechos reservados KODIGO | Transformación Digital para la docencia | by Contreras</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
